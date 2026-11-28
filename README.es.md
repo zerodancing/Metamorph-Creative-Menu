@@ -1,6 +1,6 @@
 [English](README.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [**Español**](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-# Metamorph: Creative Menu
+# Metamorph
 
 Crea varitas y criaturas y prueba hechizos en Noita. Guarda varitas, pinta con materiales, posee criaturas y cambia el clima.
 

@@ -1,6 +1,6 @@
 [English](README.md) · [Русский](README.ru.md) · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [**한국어**](README.ko.md)
 
-# Metamorph: Creative Menu
+# Metamorph
 
 Noita에서 지팡이를 만들고 생물을 소환하고 주문을 시험할 수 있습니다. 지팡이를 저장하고, 물질로 그리고, 생물에 빙의하거나 날씨를 바꿀 수도 있습니다.
 
