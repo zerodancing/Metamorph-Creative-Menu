@@ -4,7 +4,7 @@
 
 Собирайте жезлы, создавайте существ и пробуйте заклинания в Noita. Можно сохранять жезлы как пресеты, рисовать материалами, вселяться в существ и менять погоду.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Установка
 

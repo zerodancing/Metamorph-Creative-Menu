@@ -24,7 +24,7 @@ README_FILES = [
 
 REQUIRED_MARKERS = [
     "zerodancing",
-    "latest-build",
+    "/releases/latest",
     "Unsafe Mods",
     "NoitaPatcher",
     "Entangled Worlds",

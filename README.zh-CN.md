@@ -4,7 +4,7 @@
 
 在 Noita 里制作魔杖、生成生物和测试法术。可以保存魔杖、用材料绘画、附身生物，也可以改变天气。
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## 安装
 

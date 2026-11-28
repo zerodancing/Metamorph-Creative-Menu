@@ -4,7 +4,7 @@
 
 Crea bacchette e creature e prova gli incantesimi in Noita. Salva le bacchette, disegna con i materiali, possiedi creature e cambia il meteo.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Installazione
 

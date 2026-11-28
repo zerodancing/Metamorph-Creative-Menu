@@ -4,7 +4,7 @@
 
 Crea varitas y criaturas y prueba hechizos en Noita. Guarda varitas, pinta con materiales, posee criaturas y cambia el clima.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Instalación
 

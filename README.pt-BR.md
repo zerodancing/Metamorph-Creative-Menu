@@ -4,7 +4,7 @@
 
 Monte varinhas, invoque criaturas e teste feitiços em Noita. Salve varinhas, pinte com materiais, possua criaturas e mude o clima.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Instalação
 

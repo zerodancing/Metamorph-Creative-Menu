@@ -4,7 +4,7 @@
 
 Baue Zauberstäbe, erschaffe Kreaturen und probiere Zauber in Noita aus. Speichere Zauberstäbe, male mit Materialien, übernimm Kreaturen und ändere das Wetter.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Installation
 

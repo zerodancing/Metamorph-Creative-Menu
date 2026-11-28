@@ -4,7 +4,7 @@
 
 Fabriquez des baguettes, créez des créatures et essayez des sorts dans Noita. Enregistrez des baguettes, peignez avec les matériaux, incarnez des créatures et changez la météo.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Installation
 

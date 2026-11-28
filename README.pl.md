@@ -4,7 +4,7 @@
 
 Twórz różdżki i stworzenia oraz wypróbowuj zaklęcia w Noita. Zapisuj różdżki, maluj materiałami, przejmuj stworzenia i zmieniaj pogodę.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## Instalacja
 

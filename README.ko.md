@@ -4,7 +4,7 @@
 
 Noita에서 지팡이를 만들고 생물을 소환하고 주문을 시험할 수 있습니다. 지팡이를 저장하고, 물질로 그리고, 생물에 빙의하거나 날씨를 바꿀 수도 있습니다.
 
-[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/tag/latest-build) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
+[zerodancing](https://github.com/zerodancing) · [ZIP](https://github.com/zerodancing/Metamorph-Creative-Menu/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3785170245)
 
 ## 설치
 
