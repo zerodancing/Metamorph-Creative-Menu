@@ -1,4 +1,4 @@
-name: Publish Metamorph 4
+name: Publish Metamorph
 on:
   push:
     branches: ['release/metamorph-4']
@@ -12,13 +12,11 @@ jobs:
       - uses: actions/checkout@v7
       - name: Verify the player package
         run: |
-          echo '3e9c6f17e730c6ff744d7ce03bfd83c14a9b631d7cdb8619e2c83d040e81191f  Metamorph_4.zip' | sha256sum -c -
+          echo '1f63a7c5d7d87b9a8ae2f3e3447f425eb466adccfa8cd215ba75d64f57998409  Metamorph_4.zip' | sha256sum -c -
           python -m zipfile -t Metamorph_4.zip
-      - name: Publish Metamorph 4
+      - name: Update the version 4 release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v4 Metamorph_4.zip --target "$GITHUB_SHA" --latest \
-            --title 'Metamorph: Creative Menu 4' \
-            --notes 'Standalone build for Noita. The creature editor supports custom health, effects, appearances and projectiles. Wand spell edits apply immediately and support undo and redo. Entangled Worlds is optional and experimental.'
-          gh release edit v4.0.2-r60.1 --draft
+          gh release upload v4 Metamorph_4.zip --clobber
+          gh release edit v4 --title Metamorph
