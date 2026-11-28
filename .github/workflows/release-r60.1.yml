@@ -1,0 +1,26 @@
+name: Publish R60.1 package
+
+on:
+  push:
+    branches: ['release/r60.1']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Verify the tested player package
+        run: |
+          echo '717191c75d486995bf1cc4541fb7add236f61a6e554370ae60e3d71c6e006fd5  Metamorph-Creative-Menu.zip' | sha256sum -c -
+          python -m zipfile -t Metamorph-Creative-Menu.zip
+      - name: Publish R60.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v4.0.2-r60.1 Metamorph-Creative-Menu.zip \
+            --target "$GITHUB_SHA" --latest --title 'Metamorph: Creative Menu 4.0.2 R60.1' \
+            --notes 'Standalone player package. Wand skins share one searchable gallery. Startup handles the catalogue and Entangled Worlds status after world creation. Entangled Worlds remains experimental. Use one edition of the mod at a time.'
